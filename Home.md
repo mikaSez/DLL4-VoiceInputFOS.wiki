@@ -9,3 +9,17 @@ Ce projet est effectué dans le cadre du cours de Développement Logiciel Libre 
 Le sujet du projet est le suivant : Développement d'une application pour Firefox OS permettant d'écrire des sms et des mails à la voix.
 
 L'objectif est d'utiliser des API OpenSource de reconnaissance vocale. 
+
+## Analyse du sujet
+
+Après analyse des solutions actuellement existantes, nous avons pu voir que le développement de l'application n'était pas possible au sein de FirefoxOS. Notre travail va donc consister en un travail de recherche afin d'analyser l'existant et ce qu'il manque pour arriver à développer une telle application.
+
+## Outils disponibles
+
+Les outils sur lesquels nous avons fait des recherches sont les suivants : 
+* PocketSphinx
+* Web Speech API
+
+## Aboutissement en terme d'application
+
+N/A

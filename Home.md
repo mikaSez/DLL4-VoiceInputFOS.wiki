@@ -22,4 +22,5 @@ Les outils sur lesquels nous avons fait des recherches sont les suivants :
 
 ## Aboutissement en terme d'application
 
-N/A
+* AudioVisual : Une application FireFox OS s'intégrant au clavier et écoutant la voix
+* FireSpeech : Une application web de reconnaissance vocale

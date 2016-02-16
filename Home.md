@@ -20,7 +20,7 @@ Les outils sur lesquels nous avons fait des recherches sont les suivants :
 * PocketSphinx
 * Web Speech API
 
-## Aboutissement en terme d'application
+## Aboutissement en terme d'application(s)
 
 * AudioVisual : Une application FireFox OS s'intégrant au clavier et écoutant la voix
 * FireSpeech : Une application web de reconnaissance vocale

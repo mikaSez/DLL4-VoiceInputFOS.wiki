@@ -15,7 +15,7 @@ L'application est entièrement web. Elle utilise donc les langages suivants :
 * HTML5/CSS3
 * Bootstrap
 
-L'application se lance par un serveur, il est donc nécessaire d'avoir installé nodeJS (cf. le paragraphe "Installer NodeJS" ci-dessous).
+L'application se lance par un serveur, il est donc nécessaire d'avoir installé nodeJS.
 
 ## Installation
 
@@ -36,15 +36,13 @@ Le site génère un certificat que vous allez copier dans un fichier nommé _ser
 
 Ces deux fichiers sont à mettre dans un dossier _ssl_ à l'intérieur du dossier _server_.
 
-**Installer NodeJS.**
-
-Sous Linux, avec les commandes :
-`sudo apt-add-repository ppa:chris-lea/node.js`
-`sudo apt-get update`
-`sudo apt-get install nodejs `
-
 **Lancer le serveur.**
 
+Afin d'utiliser le serveur, il faut installer le module _express_, nécessaire à l'exécution de l'application. 
+* Ouvrir l'invite de commande nodeJS
+* Lancer la commande 
+
+`node server_speech.js`
 
 ## Capture d'écran
 

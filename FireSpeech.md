@@ -49,7 +49,7 @@ Le message suivant apparaît dans la console.
 
 **Ouvrir l'application.**
 
-Dans votre navigateur, aller à l'adresse **_https://localhost:8080/speech.html_**. 
+Dans le navigateur Chrome, aller à l'adresse **_https://localhost:8080/speech.html_**. 
 
 
 ## Capture d'écran

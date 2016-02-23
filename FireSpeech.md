@@ -19,3 +19,8 @@ L'application se lance par un serveur, il est donc nécessaire d'avoir installé
 
 ## Installation
 
+## Capture d'écran
+
+![FireSpeech Capture](http://img11.hostingpics.net/pics/469549firespeechCap.png)
+
+

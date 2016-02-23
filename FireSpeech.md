@@ -12,7 +12,8 @@ Il est possible de corriger par le clavier ce qui a été écrit. Il est égalem
 
 L'application est entièrement web. Elle utilise donc les langages suivants : 
 * Javascript
-* HTML/CSS
+* HTML5/CSS3
+* Bootstrap
 
 L'application se lance par un serveur, il est donc nécessaire d'avoir installé nodeJS.
 

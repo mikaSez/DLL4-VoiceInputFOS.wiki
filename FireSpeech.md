@@ -47,8 +47,9 @@ Afin d'utiliser le serveur, il faut installer le module _express_, nécessaire �
 Le message suivant apparaît dans la console.
 ![NodeJS](http://img11.hostingpics.net/pics/714044CaptureNode.png)
 
-**Ouvrir l'application**
+**Ouvrir l'application.**
 
+Dans votre navigateur, aller à l'adresse **_https://localhost:8080/speech.html_**. 
 
 
 ## Capture d'écran

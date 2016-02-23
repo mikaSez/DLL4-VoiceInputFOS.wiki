@@ -15,19 +15,36 @@ L'application est entièrement web. Elle utilise donc les langages suivants :
 * HTML5/CSS3
 * Bootstrap
 
-L'application se lance par un serveur, il est donc nécessaire d'avoir installé nodeJS.
+L'application se lance par un serveur, il est donc nécessaire d'avoir installé nodeJS (cf. le paragraphe "Installer NodeJS" ci-dessous).
 
 ## Installation
 
-1. Télécharger le dossier "Firespeech" directement sur votre ordinateur.
-Ce dossier contient les dossiers suivants : 
-* Client
-* Server
-2. Créer le certificat et la clé.
-La présence du serveur permet de lancer l'application sur un serveur sécurisé et ainsi éviter que Chrome demande sans cesse l'accès au microphone. Cela explique la nécessité d'installer nodeJS.
-Pour créer le certificat et la clé, rendez-vous sur le lien suivant : [http://www.trustico.fr/ssltools/create/certificate-pem/create-self-signed-ssl-certificate.php](http://www.trustico.fr/ssltools/create/certificate-pem/create-self-signed-ssl-certificate.php)
-Le site génère un certificat que vous allez copier dans un fichier nommé server.crt et une clé que vous allez copier dans un fichier nommé server.key.
-Ces deux fichiers sont à mettre dans un dossier "ssl" à l'intérieur du dossier "Server".
+**Télécharger le dossier _firespeech_ directement sur votre ordinateur.**
+
+Ce dossier contient deux dossiers : _client_ et _server_. 
+
+Le dossier _client_ correspond au dossier contenant l'application. Le dossier _server_ contient uniquement les fichiers utiles au lancement du serveur sécurisé.
+
+
+**Créer le certificat et la clé.**
+
+La présence du serveur sécurisé permet d'éviter que Chrome demande sans cesse l'accès au microphone. Cela explique la nécessité d'installer nodeJS.
+
+Pour créer le certificat et la clé, rendez-vous sur le lien suivant : [http://www.trustico.fr/ssltools/create/certificate-pem/create-self-signed-ssl-certificate.php](http://www.trustico.fr/ssltools/create/certificate-pem/create-self-signed-ssl-certificate.php).
+
+Le site génère un certificat que vous allez copier dans un fichier nommé _server.crt_ et une clé que vous allez copier dans un fichier nommé _server.key_.
+
+Ces deux fichiers sont à mettre dans un dossier _ssl_ à l'intérieur du dossier _server_.
+
+**Installer NodeJS.**
+
+Sous Linux, avec les commandes :
+`sudo apt-add-repository ppa:chris-lea/node.js`
+`sudo apt-get update`
+`sudo apt-get install nodejs `
+
+**Lancer le serveur.**
+
 
 ## Capture d'écran
 

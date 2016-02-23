@@ -40,9 +40,16 @@ Ces deux fichiers sont à mettre dans un dossier _ssl_ à l'intérieur du dossie
 
 Afin d'utiliser le serveur, il faut installer le module _express_, nécessaire à l'exécution de l'application. 
 * Ouvrir l'invite de commande nodeJS
-* Lancer la commande 
+* Dans le dossier _server_, lancer la commande 
 
 `node server_speech.js`
+
+Le message suivant apparaît dans la console.
+![NodeJS](http://img11.hostingpics.net/pics/714044CaptureNode.png)
+
+**Ouvrir l'application**
+
+
 
 ## Capture d'écran
 
